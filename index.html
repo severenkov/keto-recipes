@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keto Kitchen — Simple Keto Recipes</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: #f8f5f0;
+      color: #2d2d2d;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #2d6a4f, #40916c);
+      color: white;
+      text-align: center;
+      padding: 3rem 1rem;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      font-weight: 700;
+      letter-spacing: -1px;
+    }
+
+    header p {
+      font-size: 1.15rem;
+      margin-top: 0.5rem;
+      opacity: 0.9;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    .recipes {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+      overflow: hidden;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+    }
+
+    .card-header {
+      background: linear-gradient(135deg, #40916c, #52b788);
+      color: white;
+      padding: 1.25rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .card-header h2 {
+      font-size: 1.2rem;
+      font-weight: 600;
+    }
+
+    .card-header .emoji {
+      font-size: 2rem;
+    }
+
+    .card-body {
+      padding: 1.25rem 1.5rem;
+    }
+
+    .macros {
+      display: flex;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .macro {
+      background: #e8f5e9;
+      color: #2d6a4f;
+      padding: 0.25rem 0.65rem;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .meta {
+      display: flex;
+      gap: 1rem;
+      font-size: 0.85rem;
+      color: #777;
+      margin-bottom: 1rem;
+    }
+
+    .section-title {
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #40916c;
+      margin: 0.75rem 0 0.4rem;
+    }
+
+    .card-body ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .card-body ul li {
+      padding: 0.2rem 0;
+      font-size: 0.92rem;
+      position: relative;
+      padding-left: 1rem;
+    }
+
+    .card-body ul li::before {
+      content: "\2022";
+      position: absolute;
+      left: 0;
+      color: #52b788;
+      font-weight: bold;
+    }
+
+    .steps {
+      font-size: 0.92rem;
+      color: #444;
+    }
+
+    .steps ol {
+      padding-left: 1.2rem;
+    }
+
+    .steps ol li {
+      padding: 0.15rem 0;
+    }
+
+    details summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: #2d6a4f;
+      font-size: 0.95rem;
+      padding: 0.5rem 0;
+      user-select: none;
+    }
+
+    details summary:hover {
+      color: #52b788;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: #999;
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Keto Kitchen</h1>
+  <p>10 Simple & Delicious Low-Carb Recipes</p>
+</header>
+
+<div class="container">
+  <div class="recipes">
+
+    <!-- 1 -->
+    <div class="card">
+      <div class="card-header">
+        <h2>Bacon & Egg Cups</h2>
+        <span class="emoji">&#x1F953;</span>
+      </div>
+      <div class="card-body">
+        <div class="macros">
+          <span class="macro">4g net carbs</span>
+          <span class="macro">22g fat</span>
+          <span class="macro">18g protein</span>
+        </div>
+        <div class="meta">
+          <span>&#9201; 25 min</span>
+          <span>&#127869; 4 servings</span>
+        </div>
+        <div class="section-title">Ingredients</div>
+        <ul>
+          <li>8 slices bacon</li>
+          <li>8 large eggs</li>
+          <li>Salt & pepper</li>
+          <li>Shredded cheddar (optional)</li>
+        </ul>
+        <details>
+          <summary>View Steps</summary>
+          <div class="steps">
+            <ol>
+              <li>Preheat oven to 190&#176;C (375&#176;F).</li>
+              <li>Line each cup of a muffin tin with a bacon slice.</li>
+              <li>Crack an egg into each cup. Season.</li>
+              <li>Bake 15&#8211;18 min until eggs are set. Top with cheese if desired.</li>
+            </ol>
+          </div>
+        </details>
+      </div>
+    </div>
+
+    <!-- 2 -->
+    <div class="card">
+      <div class="card-header">
+        <h2>Avocado Chicken Salad</h2>
+        <span class="emoji">&#x1F951;</span>
+      </div>
+      <div class="card-body">
+        <div class="macros">
+          <span class="macro">3g net carbs</span>
+          <span class="macro">28g fat</span>
+          <span class="macro">25g protein</span>
+        </div>
+        <div class="meta">
+          <span>&#9201; 10 min</span>
+          <span>&#127869; 2 servings</span>
+        </div>
+        <div class="section-title">Ingredients</div>
+        <ul>
+          <li>2 cups cooked chicken, shredded</li>
+          <li>1 ripe avocado</li>
+          <li>2 tbsp mayo</li>
+          <li>Juice of &#189; lemon</li>
+          <li>Salt, pepper, garlic powder</li>
+        </ul>
+        <details>
+          <summary>View Steps</summary>
+          <div class="steps">
+            <ol>
+              <li>Mash avocado in a bowl.</li>
+              <li>Mix in mayo, lemon juice, and seasonings.</li>
+              <li>Fold in shredded chicken. Serve on lettuce wraps.</li>
+            </ol>
+          </div>
+        </details>
+      </div>
+    </div>
+
+    <!-- 3 -->
+    <div class="card">
+      <div class="card-header">
+        <h2>Garlic Butter Shrimp</h2>
+        <span class="emoji">&#x1F990;</span>
+      </div>
+      <div class="card-body">
+        <div class="macros">
+          <span class="macro">2g net carbs</span>
+          <span class="macro">18g fat</span>
+          <span class="macro">24g protein</span>
+        </div>
+        <div class="meta">
+          <span>&#9201; 15 min</span>
+          <span>&#127869; 2 servings</span>
+        </div>
+        <div class="section-title">Ingredients</div>
+        <ul>
+          <li>400g shrimp, peeled</li>
+          <li>3 tbsp butter</li>
+          <li>4 cloves garlic, minced</li>
+          <li>Fresh parsley, chopped</li>
+          <li>Red pepper flakes</li>
+        </ul>
+        <details>
+          <summary>View Steps</summary>
+          <div class="steps">
+            <ol>
+              <li>Melt butter in a skillet over medium-high heat.</li>
+              <li>Add garlic, cook 30 seconds.</li>
+              <li>Add shrimp, cook 2&#8211;3 min per side until pink.</li>
+              <li>Garnish with parsley and pepper flakes.</li>
+            </ol>
+          </div>
+        </details>
+      </div>
+    </div>
+
+    <!-- 4 -->
+    <div class="card">
+      <div class="card-header">
+        <h2>Cheesy Cauliflower Mash</h2>
+        <span class="emoji">&#x1F9C0;</span>
+      </div>
+      <div class="card-body">
+        <div class="macros">
+          <span class="macro">5g net carbs</span>
+          <span class="macro">16g fat</span>
+          <span class="macro">6g protein</span>
+        </div>
+        <div class="meta">
+          <span>&#9201; 20 min</span>
+          <span>&#127869; 4 servings</span>
+        </div>
+        <div class="section-title">Ingredients</div>
+        <ul>
+          <li>1 large head cauliflower</li>
+          <li>60g cream cheese</li>
+          <li>2 tbsp butter</li>
+          <li>&#189; cup shredded cheddar</li>
+          <li>Salt, pepper, chives</li>
+        </ul>
+        <details>
+          <summary>View Steps</summary>
+          <div class="steps">
+            <ol>
+              <li>Steam cauliflower florets until very tender (10 min).</li>
+              <li>Drain well and add to a bowl.</li>
+              <li>Add cream cheese, butter, and cheddar. Mash or blend.</li>
+              <li>Season and top with chives.</li>
+            </ol>
+          </div>
+        </details>
+      </div>
+    </div>
+
+    <!-- 5 -->
+    <div class="card">
+      <div class="card-header">
+        <h2>Zucchini Noodle Bolognese</h2>
+        <span class="emoji">&#x1F35D;</span>
+      </div>
+      <div class="card-body">
+        <div class="macros">
+          <span class="macro">7g net carbs</span>
+          <span class="macro">20g fat</span>
+          <span class="macro">22g protein</span>
+        </div>
+        <div class="meta">
+          <span>&#9201; 25 min</span>
+          <span>&#127869; 3 servings</span>
+        </div>
+        <div class="section-title">Ingredients</div>
+        <ul>
+          <li>3 medium zucchini, spiralized</li>
+          <li>300g ground beef</li>
+          <li>&#189; cup sugar-free marinara</li>
+          <li>1 tbsp olive oil</li>
+          <li>Italian seasoning, garlic</li>
+        </ul>
+        <details>
+          <summary>View Steps</summary>
+          <div class="steps">
+            <ol>
+              <li>Brown beef with garlic and seasoning in olive oil.</li>
+              <li>Stir in marinara, simmer 5 min.</li>
+              <li>Saut&#233; zucchini noodles 2&#8211;3 min in a separate pan.</li>
+              <li>Top zoodles with meat sauce. Serve with parmesan.</li>
+            </ol>
+          </div>
+        </details>
+      </div>
+    </div>
+
+    <!-- 6 -->
+    <div class="card">
+      <div class="card-header">
+        <h2>Caprese Stuffed Chicken</h2>
+        <span class="emoji">&#x1F357;</span>
+      </div>
+      <div class="card-body">
+        <div class="macros">
+          <span class="macro">2g net carbs</span>
+          <span class="macro">22g fat</span>
+          <span class="macro">40g protein</span>
+        </div>
+        <div class="meta">
+          <span>&#9201; 30 min</span>
+          <span>&#127869; 2 servings</span>
+        </div>
+        <div class="section-title">Ingredients</div>
+        <ul>
+          <li>2 chicken breasts</li>
+          <li>4 slices fresh mozzarella</li>
+          <li>4 slices tomato</li>
+          <li>Fresh basil leaves</li>
+          <li>1 tbsp olive oil, balsamic glaze</li>
+        </ul>
+        <details>
+          <summary>View Steps</summary>
+          <div class="steps">
+            <ol>
+              <li>Cut a pocket in each chicken breast.</li>
+              <li>Stuff with mozzarella, tomato, and basil.</li>
+              <li>Sear in olive oil 3 min per side.</li>
+              <li>Bake at 200&#176;C (400&#176;F) for 15 min. Drizzle with balsamic.</li>
+            </ol>
+          </div>
+        </details>
+      </div>
+    </div>
+
+    <!-- 7 -->
+    <div class="card">
+      <div class="card-header">
+        <h2>Keto Taco Lettuce Wraps</h2>
+        <span class="emoji">&#x1F32E;</span>
+      </div>
+      <div class="card-body">
+        <div class="macros">
+          <span class="macro">4g net carbs</span>
+          <span class="macro">19g fat</span>
+          <span class="macro">20g protein</span>
+        </div>
+        <div class="meta">
+          <span>&#9201; 15 min</span>
+          <span>&#127869; 4 servings</span>
+        </div>
+        <div class="section-title">Ingredients</div>
+        <ul>
+          <li>500g ground beef or turkey</li>
+          <li>2 tbsp taco seasoning (no sugar)</li>
+          <li>Butter lettuce leaves</li>
+          <li>Shredded cheese, sour cream</li>
+          <li>Diced avocado, salsa</li>
+        </ul>
+        <details>
+          <summary>View Steps</summary>
+          <div class="steps">
+            <ol>
+              <li>Brown meat in a skillet, drain fat.</li>
+              <li>Add taco seasoning and &#188; cup water. Simmer 5 min.</li>
+              <li>Spoon meat into lettuce cups.</li>
+              <li>Top with cheese, sour cream, avocado, and salsa.</li>
+            </ol>
+          </div>
+        </details>
+      </div>
+    </div>
+
+    <!-- 8 -->
+    <div class="card">
+      <div class="card-header">
+        <h2>Salmon with Lemon Butter</h2>
+        <span class="emoji">&#x1F41F;</span>
+      </div>
+      <div class="card-body">
+        <div class="macros">
+          <span class="macro">1g net carbs</span>
+          <span class="macro">26g fat</span>
+          <span class="macro">34g protein</span>
+        </div>
+        <div class="meta">
+          <span>&#9201; 20 min</span>
+          <span>&#127869; 2 servings</span>
+        </div>
+        <div class="section-title">Ingredients</div>
+        <ul>
+          <li>2 salmon fillets</li>
+          <li>2 tbsp butter</li>
+          <li>Juice of 1 lemon</li>
+          <li>2 cloves garlic, minced</li>
+          <li>Fresh dill, salt & pepper</li>
+        </ul>
+        <details>
+          <summary>View Steps</summary>
+          <div class="steps">
+            <ol>
+              <li>Season salmon with salt and pepper.</li>
+              <li>Sear skin-side down in butter, 4 min.</li>
+              <li>Flip, add garlic and lemon juice. Cook 3&#8211;4 min.</li>
+              <li>Garnish with fresh dill. Serve with steamed greens.</li>
+            </ol>
+          </div>
+        </details>
+      </div>
+    </div>
+
+    <!-- 9 -->
+    <div class="card">
+      <div class="card-header">
+        <h2>Spinach & Feta Omelette</h2>
+        <span class="emoji">&#x1F95A;</span>
+      </div>
+      <div class="card-body">
+        <div class="macros">
+          <span class="macro">2g net carbs</span>
+          <span class="macro">24g fat</span>
+          <span class="macro">20g protein</span>
+        </div>
+        <div class="meta">
+          <span>&#9201; 10 min</span>
+          <span>&#127869; 1 serving</span>
+        </div>
+        <div class="section-title">Ingredients</div>
+        <ul>
+          <li>3 large eggs</li>
+          <li>1 cup fresh spinach</li>
+          <li>30g crumbled feta</li>
+          <li>1 tbsp butter</li>
+          <li>Salt, pepper, nutmeg pinch</li>
+        </ul>
+        <details>
+          <summary>View Steps</summary>
+          <div class="steps">
+            <ol>
+              <li>Whisk eggs with salt, pepper, and nutmeg.</li>
+              <li>Melt butter in a non-stick pan over medium heat.</li>
+              <li>Pour in eggs, add spinach and feta as edges set.</li>
+              <li>Fold omelette in half, cook 1 more min. Serve.</li>
+            </ol>
+          </div>
+        </details>
+      </div>
+    </div>
+
+    <!-- 10 -->
+    <div class="card">
+      <div class="card-header">
+        <h2>Keto Chocolate Mousse</h2>
+        <span class="emoji">&#x1F36B;</span>
+      </div>
+      <div class="card-body">
+        <div class="macros">
+          <span class="macro">3g net carbs</span>
+          <span class="macro">30g fat</span>
+          <span class="macro">3g protein</span>
+        </div>
+        <div class="meta">
+          <span>&#9201; 10 min + chill</span>
+          <span>&#127869; 4 servings</span>
+        </div>
+        <div class="section-title">Ingredients</div>
+        <ul>
+          <li>1 cup heavy whipping cream</li>
+          <li>2 tbsp cocoa powder</li>
+          <li>2 tbsp powdered erythritol</li>
+          <li>1 tsp vanilla extract</li>
+          <li>Pinch of salt</li>
+        </ul>
+        <details>
+          <summary>View Steps</summary>
+          <div class="steps">
+            <ol>
+              <li>Whip cream until soft peaks form.</li>
+              <li>Sift in cocoa powder and erythritol. Add vanilla and salt.</li>
+              <li>Gently fold until combined and fluffy.</li>
+              <li>Spoon into cups. Chill 30 min before serving.</li>
+            </ol>
+          </div>
+        </details>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  Keto Kitchen &copy; 2026 &mdash; Eat well, stay low-carb.
+</footer>
+
+</body>
+</html>
